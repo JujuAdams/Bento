@@ -38,6 +38,16 @@
 // How long, in milliseconds, the primary button must be held down to count as a "long click".
 #macro BENTO_LONG_CLICK_TIME  420 //milliseconds
 
+// Normally, Bento will only draw a hovered element when that element is positively hovered.
+// However, by setting `BENTO_MOUSE_DRAW_HOVER_PERSISTS` to `true` you will allow the previously
+// hovered element to be drawn as hovered when using a mouse even if the mouse is no longer over
+// the element.
+// 
+// N.B. This behaviour is purely visual and functions such as `BentoGetHover()` will return `false`
+//      in cases where drawn-hover state has persisted for an element.
+//
+#macro BENTO_MOUSE_DRAW_HOVER_PERSISTS  false
+
 
 
 ///////

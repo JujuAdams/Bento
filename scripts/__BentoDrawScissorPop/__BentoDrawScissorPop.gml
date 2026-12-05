@@ -6,13 +6,12 @@ function __BentoDrawScissorPop()
 {
     static _scissorStack = __BentoSystem().__scissorStack;
     
-    var _hoverElement = __layer.__hoverElement;
-    if (BentoExists(_hoverElement))
+    if (BentoExists(__layer.__hoverElementDraw))
     {
-        var _hoverElementVars = _hoverElement.BENTO_VARS;
-        if (_hoverElementVars.__scissorParent == self)
+        var _drawElementVars = __layer.__hoverElementDraw.BENTO_VARS;
+        if (_drawElementVars.__scissorParent == self)
         {
-            _hoverElementVars.__eventDrawHover();
+            _drawElementVars.__eventDrawHover();
         }
     }
     

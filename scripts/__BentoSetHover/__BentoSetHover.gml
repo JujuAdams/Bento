@@ -24,6 +24,15 @@ function __BentoSetHover(_element, _byPlayer)
         
         __hoverElement = _element;
         
+        //Set the drawn hover element provided we're allow to based on our input mode,
+        //button type of the element, and `BENTO_MOUSE_DRAW_HOVER_PERSISTS`
+        if ((not BENTO_MOUSE_DRAW_HOVER_PERSISTS)
+        ||  (__inputMode != BENTO_MODE_MOUSE)
+        ||  (_element.BENTO_VARS.__buttonType & BENTO_BUTTON_POINTER))
+        {
+            __hoverElementDraw = _element;
+        }
+        
         //So long as we have a drag & drop element, set its target
         if (BentoExists(__carryItemElement))
         {
@@ -42,7 +51,7 @@ function __BentoSetHover(_element, _byPlayer)
     }
     else
     {
-        __ClearHoverElement();
+        __ClearHoverElement(false);
     }
     
     __hoverElementSoft = BENTO_NO_ELEMENT;

@@ -205,7 +205,7 @@ function __BentoUpdateActiveElement(_elementVars)
                             //Unhover and unhold us. This makes it clear that the player is no longer interacting
                             //with us and instead is interacting with the scrolling parent
                             other.__holdElement = BENTO_NO_ELEMENT;
-                            other.__ClearHoverElement();
+                            other.__ClearHoverElement(true);
                         }
                     }
                 }
