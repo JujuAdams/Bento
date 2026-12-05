@@ -150,9 +150,6 @@ function __BentoClassEnvironment(_name) constructor
             var _state = (_hotkeyStateMap[? _key] ?? __BENTO_STATE_OFF) >> 1;
             if (_hotkeyInputMap[? _key]) _state |= __BENTO_STATE_START;
             _hotkeyStateMap[? _key] = _state;
-            
-            __BentoTrace($"env hotkey \"{_key}\" = {_state}");
-            
             _key = ds_map_find_next(_hotkeyInputMap, _key);
         }
         
