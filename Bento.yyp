@@ -376,6 +376,7 @@
     {"id":{"name":"BentoCreateFromJSON","path":"scripts/BentoCreateFromJSON/BentoCreateFromJSON.yy",},},
     {"id":{"name":"BentoCreateWithOffset","path":"scripts/BentoCreateWithOffset/BentoCreateWithOffset.yy",},},
     {"id":{"name":"BentoCursorGetBox","path":"scripts/BentoCursorGetBox/BentoCursorGetBox.yy",},},
+    {"id":{"name":"BentoCursorGetDrawHover","path":"scripts/BentoCursorGetDrawHover/BentoCursorGetDrawHover.yy",},},
     {"id":{"name":"BentoCursorGetDX","path":"scripts/BentoCursorGetDX/BentoCursorGetDX.yy",},},
     {"id":{"name":"BentoCursorGetDY","path":"scripts/BentoCursorGetDY/BentoCursorGetDY.yy",},},
     {"id":{"name":"BentoCursorGetEnterByNavigation","path":"scripts/BentoCursorGetEnterByNavigation/BentoCursorGetEnterByNavigation.yy",},},
