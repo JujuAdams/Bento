@@ -1,5 +1,8 @@
 // Feather disable all
 
+/// Returns the hovered element for a layer. If no layer can be found or no element is hovered,
+/// this function will return `BENTO_NO_ELEMENT`.
+/// 
 /// @param [layerOrName]
 /// @param [environmentOrName]
 

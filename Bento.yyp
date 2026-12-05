@@ -476,6 +476,7 @@
     {"id":{"name":"BentoLayerEnsure","path":"scripts/BentoLayerEnsure/BentoLayerEnsure.yy",},},
     {"id":{"name":"BentoLayerExists","path":"scripts/BentoLayerExists/BentoLayerExists.yy",},},
     {"id":{"name":"BentoLayerGetBlockingAnimation","path":"scripts/BentoLayerGetBlockingAnimation/BentoLayerGetBlockingAnimation.yy",},},
+    {"id":{"name":"BentoLayerGetDrawHovered","path":"scripts/BentoLayerGetDrawHovered/BentoLayerGetDrawHovered.yy",},},
     {"id":{"name":"BentoLayerGetDrawWhenBackgrounded","path":"scripts/BentoLayerGetDrawWhenBackgrounded/BentoLayerGetDrawWhenBackgrounded.yy",},},
     {"id":{"name":"BentoLayerGetHovered","path":"scripts/BentoLayerGetHovered/BentoLayerGetHovered.yy",},},
     {"id":{"name":"BentoLayerGetHoveringAny","path":"scripts/BentoLayerGetHoveringAny/BentoLayerGetHoveringAny.yy",},},
