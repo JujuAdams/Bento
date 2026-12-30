@@ -54,18 +54,6 @@ function __BentoEnsureStepOrderInner(_layer, _stepOrder, _elementVars, _inputMod
             }
             
             array_push(_stepOrder, __eventStepScissorPop);
-            
-            //TODO - Do we want to allow scrollbar behaviour outside of scissoring?
-            
-            if (__scrollbarHori != undefined)
-            {
-                array_push(_stepOrder, method(__scrollbarHori, __scrollbarHori.__Update));
-            }
-            
-            if (__scrollbarVert != undefined)
-            {
-                array_push(_stepOrder, method(__scrollbarVert, __scrollbarVert.__Update));
-            }
         }
         else
         {
@@ -76,6 +64,16 @@ function __BentoEnsureStepOrderInner(_layer, _stepOrder, _elementVars, _inputMod
                 __BentoEnsureStepOrderInner(_layer, _stepOrder, _array[_i], _inputModeType);
                 ++_i;
             }
+        }
+        
+        if (__scrollbarHori != undefined)
+        {
+            array_push(_stepOrder, method(__scrollbarHori, __scrollbarHori.__Update));
+        }
+        
+        if (__scrollbarVert != undefined)
+        {
+            array_push(_stepOrder, method(__scrollbarVert, __scrollbarVert.__Update));
         }
     }
 }
